@@ -241,9 +241,9 @@ function draw(time){
     const y=BASE_Y+(ry+bob-BASE_Y)*ease+de*140;
 
     const bloom=Math.max(0,Math.min(1,(e-p.delay-500)/1100));
-    const r=Math.round((70+(p.r-70)*bloom)/16)*16;
-    const g=Math.round((220+(p.g-220)*bloom)/16)*16;
-    const b=Math.round((70+(p.b-70)*bloom)/16)*16;
+   const r=Math.round((70+(p.r-70)*bloom)/16)*16;
+const g=Math.round((220+(p.g-220)*bloom)/16)*16;
+const b=Math.round((70+(p.b-70)*bloom)/16)*16;*16;
     ctx.fillStyle='rgba('+r+','+g+','+b+','+(1-dissolve)+')';
     ctx.fillText(p.ch,x,y);
   });
